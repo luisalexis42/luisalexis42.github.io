@@ -81,7 +81,6 @@
     <h2>Where records are kept</h2>
     <div>
       <p>Upload records and statistics are kept in a database file in a private GitHub repository. Backup copies are kept in a private project folder on Claude, a service run by Anthropic. A summary is shown on a private dashboard, also on Claude.</p>
-      <p>As of the effective date above, those records contain no YouTube data, because the app has not yet uploaded a film or collected statistics.</p>
     </div>
   </section>
 
@@ -90,7 +89,7 @@
     <ul>
       <li>All calls to Google and YouTube use encrypted HTTPS connections.</li>
       <li>Sign-in keys are kept apart from the code and from the database, and are given only to the jobs that contact YouTube.</li>
-      <li>The one-time sign-in tool runs on the owner's computer. It does not save the keys to a file or print them. It passes them through the clipboard, which it empties at the end.</li>
+      <li>The sign-in tool runs on the owner's computer. It does not save the refresh token to a file or print it. It passes the sign-in keys through the clipboard, which it empties at the end. The file with the client ID and client secret, downloaded from Google, stays on that computer.</li>
       <li>The repository, backups and dashboard are private.</li>
       <li>Uploads start as private, and public release needs the owner's separate approval.</li>
     </ul>
