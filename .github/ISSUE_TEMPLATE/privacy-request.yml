@@ -1,0 +1,23 @@
+name: Privacy or data deletion request
+description: Ask a privacy question or ask for stored Google and YouTube data to be deleted.
+title: "Privacy request"
+body:
+  - type: markdown
+    attributes:
+      value: "**This request is public.** Do not include passwords, keys, email addresses or other private details."
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What do you need?
+      options: ["Delete my stored data", "Ask a privacy question", "Make a complaint"]
+    validations: {required: true}
+  - type: input
+    id: channel
+    attributes:
+      label: YouTube channel name
+      description: Needed for a deletion request.
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+    validations: {required: true}
